@@ -1,53 +1,34 @@
-**👋 Hi, I'm Subhasya Santhoshi**
+![AI systems I've built. Subhasya Santhoshi, AI engineer and architect](cover.png)
 
-***Freelance AI Automation Specialist & AI Engineer | Workflow & Systems Architect***
+### I design it, code it and run it.
 
-📍 India | 🎓 PG Diploma in Data Science & AI – IIIT Bangalore
+Companies bring me in when AI has to work inside the real business. I design the whole system, write the software behind it and stay responsible for it in production.
 
-I design and implement AI-driven automation systems that streamline operations, reduce manual effort, and improve system reliability. My work focuses on building production-ready workflows using LLMs, APIs, and automation platforms, with a strong emphasis on clean architecture and long-term maintainability.
+My work covers the full path: the data, the LLM layer, the application people use every day, and the checks that keep it reliable. In AI since January 2024, working with companies across the US, Canada and beyond.
 
-I approach problems from a systems perspective — translating business requirements into structured, scalable automation solutions that operate reliably in real-world environments.
+### What I do
 
-**🌟 Professional Impact**
+I cover every layer of an AI product, so one engineer owns it from the first idea to production.
 
-- Delivered AI automation systems that reduced manual operational effort by up to 60%
+- **AI architecture:** models, data, cost, access and failure handling, designed as one system
+- **LLM engineering:** agents, RAG, tool calling, structured outputs and evaluation
+- **Machine learning and data:** prediction, speech, document and video analysis, and the pipelines that feed them
+- **Full-stack engineering:** web apps, internal platforms, dashboards and APIs, from database to screen
+- **Automation and integrations:** CRMs, email, messaging and internal tools working as one system
+- **Cloud and production:** deployment, monitoring, alerts, recovery and testing before release
 
-- Built and maintained multi-system automation pipelines integrating CRMs, APIs, and databases
+### Private client work
 
-- Designed workflows optimized for stability, performance, and cost efficiency
+- **Staff scheduling platform:** about 16,000 lines of code in Next.js, React and MongoDB
+- **Business dashboard:** a company's key numbers on one page, refreshed every day
 
-- Recognized for consistently aligning technical execution with business outcomes
+### Stack
 
-**Core Expertise**
-AI Automation :
+- **Code:** Python, JavaScript, SQL, Next.js, React
+- **AI:** OpenAI, Claude, Gemini, Hugging Face, Whisper, scikit-learn, Keras
+- **Data and systems:** MongoDB, REST APIs, webhooks, n8n
+- **Cloud:** Cloudflare, Vercel, Docker
 
-Design and implementation of LLM-powered workflows using n8n, OpenAI, LangChain
+**Education:** PG in AI and Data Science, IIIT Bangalore
 
-Intelligent automation for operations, customer workflows, and internal tooling
-
-Event-driven architectures using webhooks, APIs, and conditional logic
-
-Robust workflow design with retries, fallbacks, logging, and error handling
-
-AI Engineering :
-
-Prompt engineering and structured LLM outputs
-
-API-based AI integrations and micro-services
-
-Modular automation architecture for scalability and reuse
-
-**Tech Stack**
-
-AI & ML: OpenAI, LangChain, Prompt Engineering, FUnction Calling
-Automation: n8n, Zapier, Make.com, Python, Rest APIs, Webhooks, GHL
-Engineering Practices: System Design, Workflow Architecture, Error Handling, Git, Docker, Documentation
-
-**🔗 Let’s Connect**
-
-💼 LinkedIn: https://www.linkedin.com/in/subhasya-santhoshi/
-
-📧 Email: subhasyasanthoshi129@gmail.com
-
-
- 
+**See my work:** [subhasya.pages.dev](https://subhasya.pages.dev) · [LinkedIn](https://www.linkedin.com/in/subhasya-santhoshi)
