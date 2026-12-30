@@ -1,4 +1,4 @@
-![AI systems I've built. Subhasya Santhoshi, AI engineer and architect](cover.png)
+[![AI systems I've built. Subhasya Santhoshi, AI engineer and architect](cover.png)](https://subhasya.pages.dev)
 
 ### I design it, code it and run it.
 
